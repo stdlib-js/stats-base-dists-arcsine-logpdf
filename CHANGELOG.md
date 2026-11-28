@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-10-31)
+## Unreleased (2026-11-28)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`238ed7c`](https://github.com/stdlib-js/stdlib/commit/238ed7c9d67672b94fd19a3368b6ee56e711fe09) - **refactor:** use `constants/float64/nan` in `stats/base/dists/arcsine/logpdf` [(#16933)](https://github.com/stdlib-js/stdlib/pull/16933) _(by Debojit Dey)_
 -   [`e35c83c`](https://github.com/stdlib-js/stdlib/commit/e35c83caff9fabb29f9cc6c47fe039a8b5ac3d93) - **test:** migrate `stats/base/dists/arcsine/logpdf` to ULP-based assertions [(#15053)](https://github.com/stdlib-js/stdlib/pull/15053) _(by Aryan kumar)_
 -   [`cae5335`](https://github.com/stdlib-js/stdlib/commit/cae53357950b4c389b0020878c268995cd79d222) - **docs:** propagate develop fixes to sibling packages [(#12736)](https://github.com/stdlib-js/stdlib/pull/12736) _(by Philipp Burckhardt)_
 
@@ -25,9 +26,10 @@
 
 ### Contributors
 
-A total of 2 people contributed to this release. Thank you to the following contributors:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
 -   Aryan kumar
+-   Debojit Dey
 -   Philipp Burckhardt
 
 </section>
